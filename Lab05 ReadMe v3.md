@@ -15,8 +15,8 @@
 | **Target Environment** | Microsoft Azure (single subscription, sandbox) — Azure portal, Microsoft Entra ID |
 | **Region**             | East US                                                                           |
 | **Framework**          | NIST Cybersecurity Framework (CSF)                                                |
-| **Difficulty**         | Beginner                                                                          |
-| **Estimated Time**     | 60–75 minutes (plus 10–30 min Azure Policy propagation)                           |
+
+
 
 ---
 
