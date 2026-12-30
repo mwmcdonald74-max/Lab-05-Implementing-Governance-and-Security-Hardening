@@ -1,6 +1,3 @@
-# Lab05 Diagram Image
-
-
 
 # Lab 05 — Implementing Governance and Security Hardening
 
@@ -16,7 +13,7 @@
 | **Region**             | East US                                                                           |
 | **Framework**          | NIST Cybersecurity Framework (CSF)                                                |
 
-
+!(diagram.png)
 
 ---
 
