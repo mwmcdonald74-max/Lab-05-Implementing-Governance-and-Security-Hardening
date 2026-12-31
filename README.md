@@ -472,7 +472,6 @@ Replace `<yourname>` with your first name, lowercase, no spaces.
 - [Create and manage budgets](https://learn.microsoft.com/azure/cost-management-billing/costs/tutorial-acm-create-budgets)
 - [Add or delete users — Microsoft Entra ID](https://learn.microsoft.com/entra/fundamentals/how-to-create-delete-users)
 - [NIST Cybersecurity Framework](https://www.nist.gov/cyberframework)
-- Source SOP: *Lab 05 — Implementing Governance and Security Hardening* (Jhante Charles)
 
 ---
 
