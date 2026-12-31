@@ -13,8 +13,6 @@
 | **Region**             | East US                                                                           |
 | **Framework**          | NIST Cybersecurity Framework (CSF)                                                |
 
-!(diagram.png)
-
 ---
 
 ## Table of Contents
@@ -71,6 +69,9 @@ Cloud governance is the set of rules, roles, and guardrails that answers three q
 
 ## 2. Architecture Diagram
 
+![](diagram.png)
+---
+
 ### Control / data flow
 
 | **#** | **Actor**        | **Action**                                                | **Target**                | **Result**                                            |
@@ -111,12 +112,6 @@ Cloud governance is the set of rules, roles, and guardrails that answers three q
 - **Context:** Cost spikes are both a financial and a security signal. A budget does **not** stop spend.
 - **Decision:** Create `Monthly-Lab-Budget` at 50perbillingmonthwithtwoalerts:8040) and 100% Forecasted; email recipient only.
 - **Trade-offs:** Actual = ground truth; Forecasted = early warning. Email requires a human to respond. Production adds Action Groups (SMS, webhook, Logic App, Azure Function) for automated response and distribution lists instead of one inbox.
-
-### ADR-005 — Use an incognito window to test as the Junior Developer
-
-- **Context:** Controls that aren't tested can't be trusted; testing requires signing in as a second identity.
-- **Decision:** Sign in as the Junior Developer in an Incognito/Private window while the Admin session stays open.
-- **Trade-offs:** Fast, zero-tooling verification. Manual and non-repeatable; production validates access with automated tests and access reviews.
 
 ---
 
@@ -190,7 +185,7 @@ RBAC controls **who** can act; Policy controls **what configurations** are allow
 
 ---
 
-## 6. Prerequisites Simplified
+## 6. Prerequisites
 
 ### Access and RBAC
 
@@ -207,8 +202,6 @@ RBAC controls **who** can act; Policy controls **what configurations** are allow
 | -------------------- | ------------------------------------------------------------- |
 | Browser              | Azure portal + an **Incognito/Private** window                |
 | Azure CLI (optional) | Any current Azure CLI 2.x, only for `az account show`         |
-| Phone                | For MFA setup on the Junior Developer's first sign-in         |
-| Learning             | Completed Week 5 video modules                                |
 | Patience             | Azure Policy takes 10–30 min to propagate — normal, not a bug |
 
 ```bash
